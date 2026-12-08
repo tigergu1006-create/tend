@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180">
+  <!-- Tend's icon: a white sprout on the app's teal. Rounded here for browser tabs; the iPhone rounds its own copy. -->
+  <rect width="180" height="180" rx="40" fill="#0f766e" />
+  <path d="M90 150 V88" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none" />
+  <path d="M90 96 C90 64 70 46 38 46 C38 78 58 96 90 96 Z" fill="#ffffff" />
+  <path d="M90 82 C90 50 110 32 142 32 C142 64 122 82 90 82 Z" fill="#ffffff" />
+</svg>
